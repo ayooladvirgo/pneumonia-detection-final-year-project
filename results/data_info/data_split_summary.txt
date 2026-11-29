@@ -1,0 +1,11 @@
+Data split (by image count in dataset folders)
+==================================================
+Dataset root: C:\Users\DELL\OneDrive\Documents\PNEUMONIA DETECTION FINAL YEAR PROJECT\chest_xray
+
+Train: 4684 images (79.99% of all images)
+Val:   586 images (10.01%)
+Test:  586 images (10.01%)
+Total: 5856
+
+Target ratio: Train/Val/Test = 80/10/10
+Method: Stratified split by class label (NORMAL/PNEUMONIA).

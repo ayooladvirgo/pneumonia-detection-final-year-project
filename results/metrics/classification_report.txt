@@ -1,0 +1,18 @@
+Pneumonia detection — test set classification report
+============================================================
+
+Accuracy:  0.9710
+Precision: 0.9813
+Recall:    0.9790
+F1-score:  0.9801
+ROC-AUC:   0.9944
+Average precision (PR AUC): 0.9979 (score of PNEUMONIA class)
+
+              precision    recall  f1-score   support
+
+      NORMAL     0.9434    0.9494    0.9464       158
+   PNEUMONIA     0.9813    0.9790    0.9801       428
+
+    accuracy                         0.9710       586
+   macro avg     0.9623    0.9642    0.9632       586
+weighted avg     0.9711    0.9710    0.9710       586

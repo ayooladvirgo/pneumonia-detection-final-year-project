@@ -1,0 +1,14 @@
+# Local environment
+.venv/
+
+# Chest X-ray dataset is too large for GitHub (about 2.4 GB)
+chest_xray/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Editor and temp files
+*.tmp
+~*.tmp
+*.lnk
