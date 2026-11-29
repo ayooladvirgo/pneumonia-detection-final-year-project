@@ -1,0 +1,6 @@
+tensorflow==2.21.0
+keras==3.14.0
+numpy==2.4.4
+scikit-learn==1.8.0
+matplotlib==3.10.8
+pillow==12.2.0

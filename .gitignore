@@ -12,3 +12,7 @@ __pycache__/
 *.tmp
 ~*.tmp
 *.lnk
+
+# Local submission copies. The repository keeps the source files instead.
+ZIP FILES/
+Code and Notebook/
